@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact Us | Aditya Infra Solutions</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error": "#ffffff",
+                    "surface-container-highest": "#dbe4ed",
+                    "secondary-container": "#e2e2e5",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed-dim": "#e9c400",
+                    "tertiary": "#5d5f5f",
+                    "primary-fixed": "#ffe16d",
+                    "surface-container-low": "#ecf5fe",
+                    "error-container": "#ffdad6",
+                    "primary-container": "#ffd700",
+                    "surface-container-high": "#e0e9f2",
+                    "surface-container": "#e6eff8",
+                    "inverse-primary": "#e9c400",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "on-surface-variant": "#4d4732",
+                    "on-primary": "#ffffff",
+                    "surface-bright": "#f6faff",
+                    "background": "#f6faff",
+                    "surface-variant": "#dbe4ed",
+                    "on-tertiary-container": "#5e5f5f",
+                    "primary": "#705d00",
+                    "on-surface": "#141d23",
+                    "on-secondary-container": "#636467",
+                    "tertiary-fixed": "#e2e2e2",
+                    "inverse-on-surface": "#e9f2fb",
+                    "on-error-container": "#93000a",
+                    "on-primary-container": "#705e00",
+                    "surface-tint": "#705d00",
+                    "secondary-fixed": "#e2e2e5",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "on-secondary-fixed": "#1a1c1e",
+                    "on-tertiary": "#ffffff",
+                    "surface-dim": "#d2dbe4",
+                    "outline": "#7e775f",
+                    "inverse-surface": "#293138",
+                    "on-secondary-fixed-variant": "#454749",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "on-primary-fixed": "#221b00",
+                    "secondary-fixed-dim": "#c6c6c9",
+                    "on-background": "#141d23",
+                    "error": "#ba1a1a",
+                    "surface": "#f6faff",
+                    "outline-variant": "#d0c6ab",
+                    "on-primary-fixed-variant": "#544600",
+                    "secondary": "#5d5e61",
+                    "tertiary-container": "#dadada"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-gap": "120px",
+                    "margin-desktop": "48px",
+                    "gutter": "24px",
+                    "margin-mobile": "16px",
+                    "unit": "8px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "body-md": ["Montserrat"],
+                    "label-caps": ["Montserrat"],
+                    "headline-lg": ["Montserrat"],
+                    "display-lg-mobile": ["Montserrat"],
+                    "display-lg": ["Montserrat"],
+                    "body-lg": ["Montserrat"],
+                    "headline-md": ["Montserrat"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .scrim-gradient {
+            background: linear-gradient(to top, rgba(20, 29, 35, 0.8) 0%, rgba(20, 29, 35, 0) 100%);
+        }
+        .focus-ring:focus {
+            outline: none;
+            border-color: #705d00;
+            box-shadow: 0 0 0 2px rgba(112, 93, 0, 0.2);
+        }
+        @keyframes slideInRight {
+            from { transform: translateX(100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        .animate-slide-in {
+            animation: slideInRight 0.5s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopNavBar -->
+<nav class="sticky top-0 w-full bg-surface/90 backdrop-blur-md z-[100] border-b border-outline-variant/30 shadow-sm">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-container-max mx-auto">
+<a class="flex items-center gap-3" href="index.html">
+<svg width="34" height="34" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+<path d="M40 160 L100 40 L160 160 Z" fill="none" stroke="#705d00" stroke-width="14" stroke-linejoin="round"/>
+<path d="M70 160 L100 100 L130 160" fill="none" stroke="#705d00" stroke-width="14" stroke-linejoin="round"/>
+<rect x="90" y="140" width="20" height="20" fill="#705d00"/>
+</svg>
+<span class="font-headline-md text-headline-md font-bold text-on-surface">Aditya Infra</span>
+</a>
+<div class="hidden md:flex gap-gutter items-center">
+<a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors duration-300" href="index.html">Home</a>
+<a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors duration-300" href="about.html">About</a>
+<a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors duration-300" href="services.html">Services</a>
+<a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors duration-300" href="projects.html">Projects</a>
+<a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors duration-300" href="testimonials.html">Testimonials</a>
+<a class="font-body-md text-body-md text-primary font-bold border-b-2 border-primary pb-1" href="contact.html">Contact</a>
+<a class="ml-4 bg-primary text-on-primary px-6 py-2 rounded-lg font-bold hover:brightness-90 transition-all active:scale-95 inline-block text-center" href="contact.html">Get Quote</a>
+</div>
+<button class="md:hidden text-on-surface">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[409px] min-h-[300px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0" data-alt="A high-resolution wide-angle shot of a contemporary construction site at dusk, featuring clean architectural lines, steel beams, and warm site lighting. The image is color-graded with cool charcoal tones and vibrant yellow highlights from the equipment, embodying Aditya Infra's corporate modern and tactile aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAuuJJox8YAQVoCV8cvyJCJtLTYuQzwEeC7_4QC0Vseb-yCAj1ScR0oCoDfIVLAld_G5B4ALaQWoqIWXjaC1kYh-O7hVlbrDz_LtFtzqEsomKFMxYq0Oa75uv0UciCuuPMBcjTqCYs4BVxo97uJRASiWydbXQGQ_-wnODWl0DTNhNocby_TTtppcsJpkVvCwMGkrdAHI1ltbJyGm6CGPyG1LdvEGg3UF70SKestVVH_9ShQcqcdfsK_5po8pviELCQ0Z8IMLl3G-sKt')"></div>
+<div class="absolute inset-0 bg-inverse-surface/60 z-10"></div>
+<div class="relative z-20 px-margin-desktop max-w-container-max mx-auto w-full">
+<h1 class="font-display-lg text-display-lg text-white mb-4">Connect With Our Experts</h1>
+<p class="font-body-lg text-body-lg text-surface-variant max-w-2xl">From initial blueprint to final inspection, we are ready to bring your infrastructure vision to life. Let's discuss your next milestone.</p>
+</div>
+</section>
+<!-- Contact Content Grid -->
+<section class="py-section-gap px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Contact Form Section -->
+<div class="lg:col-span-7 bg-white p-10 rounded-xl shadow-[0_10px_30px_rgba(0,0,0,0.05)] border border-outline-variant/20">
+<h2 class="font-headline-lg text-headline-lg mb-8 text-on-surface">Project Inquiry</h2>
+<form class="grid grid-cols-1 md:grid-cols-2 gap-6" id="contactForm">
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-secondary">FULL NAME</label>
+<input class="bg-surface-container-low border border-outline-variant rounded-lg p-3 focus-ring transition-all" placeholder="John Doe" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-secondary">PHONE NUMBER</label>
+<input class="bg-surface-container-low border border-outline-variant rounded-lg p-3 focus-ring transition-all" placeholder="+1 (555) 000-0000" required="" type="tel"/>
+</div>
+<div class="flex flex-col gap-2 md:col-span-2">
+<label class="font-label-caps text-label-caps text-secondary">EMAIL ADDRESS</label>
+<input class="bg-surface-container-low border border-outline-variant rounded-lg p-3 focus-ring transition-all" placeholder="john@company.com" required="" type="email"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-secondary">PROJECT TYPE</label>
+<select class="bg-surface-container-low border border-outline-variant rounded-lg p-3 focus-ring transition-all">
+<option>Commercial Construction</option>
+<option>Residential Development</option>
+<option>Industrial Infrastructure</option>
+<option>Renovation &amp; Refurbishment</option>
+<option>Consultancy</option>
+</select>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-secondary">ESTIMATED BUDGET</label>
+<select class="bg-surface-container-low border border-outline-variant rounded-lg p-3 focus-ring transition-all">
+<option>₹10L - ₹50L</option>
+<option>₹50L - ₹1Cr</option>
+<option>₹1Cr - ₹5Cr</option>
+<option>₹5Cr+</option>
+</select>
+</div>
+<div class="flex flex-col gap-2 md:col-span-2">
+<label class="font-label-caps text-label-caps text-secondary">MESSAGE</label>
+<textarea class="bg-surface-container-low border border-outline-variant rounded-lg p-3 focus-ring transition-all" placeholder="Tell us about your project requirements..." required="" rows="4"></textarea>
+</div>
+<div class="md:col-span-2 mt-4">
+<button class="w-full bg-primary text-on-primary font-bold py-4 rounded-lg hover:brightness-90 transition-all shadow-md active:scale-[0.98]" type="submit">
+                                SEND INQUIRY
+                            </button>
+</div>
+</form>
+</div>
+<!-- Sidebar Details -->
+<div class="lg:col-span-5 flex flex-col gap-gutter">
+<!-- Company Info Card -->
+<div class="bg-inverse-surface text-on-primary-fixed p-10 rounded-xl flex flex-col gap-8">
+<h3 class="font-headline-md text-headline-md text-primary-fixed">Direct Contact</h3>
+<div class="flex items-start gap-4">
+<div class="p-3 bg-surface-variant/10 rounded-lg">
+<span class="material-symbols-outlined text-primary-fixed">call</span>
+</div>
+<div>
+<p class="font-label-caps text-label-caps text-secondary-fixed-dim mb-1">PHONE</p>
+<p class="font-body-lg text-body-lg">+91 98765 43210</p>
+<p class="font-body-lg text-body-lg">+91 12345 67890</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="p-3 bg-surface-variant/10 rounded-lg">
+<span class="material-symbols-outlined text-primary-fixed">mail</span>
+</div>
+<div>
+<p class="font-label-caps text-label-caps text-secondary-fixed-dim mb-1">EMAIL</p>
+<p class="font-body-lg text-body-lg">info@adityainfra.com</p>
+<p class="font-body-lg text-body-lg">projects@adityainfra.com</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="p-3 bg-surface-variant/10 rounded-lg">
+<span class="material-symbols-outlined text-primary-fixed">location_on</span>
+</div>
+<div>
+<p class="font-label-caps text-label-caps text-secondary-fixed-dim mb-1">OFFICE ADDRESS</p>
+<p class="font-body-md text-body-md">Level 12, Skyline Corporate Tower,<br/>Business District, Mumbai 400001</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="p-3 bg-surface-variant/10 rounded-lg">
+<span class="material-symbols-outlined text-primary-fixed">schedule</span>
+</div>
+<div>
+<p class="font-label-caps text-label-caps text-secondary-fixed-dim mb-1">BUSINESS HOURS</p>
+<p class="font-body-md text-body-md">Mon - Sat: 09:00 AM - 07:00 PM<br/>Sunday: Closed</p>
+</div>
+</div>
+<hr class="border-outline-variant/20"/>
+<!-- Social Media Grid -->
+<div class="flex flex-col gap-4">
+<p class="font-label-caps text-label-caps text-secondary-fixed-dim">FOLLOW OUR PROGRESS</p>
+<div class="flex gap-4">
+<a class="w-12 h-12 rounded-lg bg-surface-variant/10 flex items-center justify-center hover:bg-primary-fixed hover:text-inverse-surface transition-all" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+<a class="w-12 h-12 rounded-lg bg-surface-variant/10 flex items-center justify-center hover:bg-primary-fixed hover:text-inverse-surface transition-all" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a class="w-12 h-12 rounded-lg bg-surface-variant/10 flex items-center justify-center hover:bg-primary-fixed hover:text-inverse-surface transition-all" href="#">
+<span class="material-symbols-outlined">group</span>
+</a>
+<a class="w-12 h-12 rounded-lg bg-surface-variant/10 flex items-center justify-center hover:bg-primary-fixed hover:text-inverse-surface transition-all" href="#">
+<span class="material-symbols-outlined">photo_camera</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Inquiry Popup Representation (Highlighted Card) -->
+<div class="bg-primary-container p-8 rounded-xl border-2 border-primary relative overflow-hidden group">
+<div class="absolute -right-10 -bottom-10 opacity-10 group-hover:scale-110 transition-transform duration-700">
+<span class="material-symbols-outlined text-[160px]">engineering</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-primary-container mb-4">Request a Site Visit?</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Our technical consultants can perform a preliminary site evaluation within 48 hours of your request.</p>
+<button class="bg-on-primary-container text-white px-8 py-3 rounded-lg font-bold hover:opacity-90 transition-all flex items-center gap-2">
+                            Schedule Now <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Google Maps Placeholder -->
+<section class="w-full h-[500px] bg-surface-container relative">
+<div class="w-full h-full opacity-80 filter grayscale brightness-110 contrast-100" data-location="Mumbai" style="">
+<!-- Map injection placeholder -->
+<div class="w-full h-full flex items-center justify-center bg-surface-container-highest">
+<div class="text-center">
+<span class="material-symbols-outlined text-primary text-6xl mb-4">map</span>
+<p class="font-headline-md">Corporate Headquarters: Mumbai</p>
+<p class="text-secondary">Level 12, Skyline Corporate Tower</p>
+</div>
+</div>
+</div>
+<!-- Interactive Floating Marker Overlay -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center">
+<div class="bg-inverse-surface text-white p-4 rounded-xl shadow-lg mb-2 animate-bounce">
+<p class="font-bold">Aditya Infra Solutions</p>
+</div>
+<div class="w-8 h-8 bg-primary rounded-full border-4 border-white shadow-xl"></div>
+</div>
+</section>
+</main>
+<!-- SideNavBar (Floating Action Buttons) -->
+<div class="fixed right-6 bottom-10 flex flex-col gap-4 z-50">
+<a class="group flex items-center gap-4" href="https://wa.me/919876543210">
+<span class="hidden group-hover:block bg-inverse-surface text-white px-4 py-2 rounded-lg font-label-caps text-label-caps animate-slide-in shadow-lg">WHATSAPP US</span>
+<div class="bg-primary p-4 rounded-full text-on-primary shadow-lg hover:scale-110 transition-transform active:scale-90">
+<span class="material-symbols-outlined">chat</span>
+</div>
+</a>
+<a class="group flex items-center gap-4" href="tel:+919876543210">
+<span class="hidden group-hover:block bg-inverse-surface text-white px-4 py-2 rounded-lg font-label-caps text-label-caps animate-slide-in shadow-lg">CALL EXPERT</span>
+<div class="bg-primary p-4 rounded-full text-on-primary shadow-lg hover:scale-110 transition-transform active:scale-90">
+<span class="material-symbols-outlined">call</span>
+</div>
+</a>
+</div>
+<!-- Footer -->
+<footer class="bg-inverse-surface w-full py-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-container-max mx-auto">
+<div class="md:col-span-1">
+<div class="font-headline-md text-headline-md text-primary-fixed mb-6">Aditya Infra</div>
+<p class="text-surface-variant font-body-md mb-8">Building the foundations of tomorrow with precision, integrity, and uncompromising quality.</p>
+</div>
+<div>
+<h5 class="text-white font-bold mb-6">Services</h5>
+<ul class="flex flex-col gap-3">
+<li><a class="text-surface-variant hover:text-primary-fixed underline transition-colors" href="services.html">Civil Engineering</a></li>
+<li><a class="text-surface-variant hover:text-primary-fixed underline transition-colors" href="services.html">Road Construction</a></li>
+<li><a class="text-surface-variant hover:text-primary-fixed underline transition-colors" href="services.html">Bridges &amp; Flyovers</a></li>
+<li><a class="text-surface-variant hover:text-primary-fixed underline transition-colors" href="services.html">Urban Development</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-white font-bold mb-6">Quick Links</h5>
+<ul class="flex flex-col gap-3">
+<li><a class="text-surface-variant hover:text-primary-fixed underline transition-colors" href="projects.html">Latest Projects</a></li>
+<li><a class="text-surface-variant hover:text-primary-fixed underline transition-colors" href="#">Career Openings</a></li>
+<li><a class="text-surface-variant hover:text-primary-fixed underline transition-colors" href="about.html">CSR Initiatives</a></li>
+<li><a class="text-surface-variant hover:text-primary-fixed underline transition-colors" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-white font-bold mb-6">Newsletter</h5>
+<p class="text-surface-variant font-body-md mb-4">Stay updated with our latest industry insights.</p>
+<div class="flex">
+<input class="bg-surface-variant/10 border border-outline-variant/30 rounded-l-lg p-3 w-full text-white focus:outline-none focus:border-primary-fixed" placeholder="Email" type="email"/>
+<button class="bg-primary-fixed text-inverse-surface px-4 rounded-r-lg font-bold">JOIN</button>
+</div>
+</div>
+</div>
+<div class="mt-section-gap pt-8 border-t border-outline-variant/10 px-margin-desktop max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-surface-variant text-body-md">© 2024 Aditya Infra Solutions. All Rights Reserved.</p>
+<div class="flex gap-8">
+<a class="text-surface-variant hover:text-primary-fixed text-body-md" href="#">Privacy Policy</a>
+<a class="text-surface-variant hover:text-primary-fixed text-body-md" href="#">Terms of Service</a>
+<a class="text-surface-variant hover:text-primary-fixed text-body-md" href="#">Sitemap</a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple form interaction
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = e.target.querySelector('button');
+            const originalText = btn.innerHTML;
+            btn.innerHTML = '<span class="material-symbols-outlined animate-spin">sync</span> SENDING...';
+            btn.disabled = true;
+            
+            setTimeout(() => {
+                btn.innerHTML = '<span class="material-symbols-outlined">check_circle</span> SENT SUCCESSFULLY';
+                btn.classList.replace('bg-primary', 'bg-green-600');
+                e.target.reset();
+            }, 1500);
+        });
+
+        // Floating Action Buttons Hover Effect Logic (Handled by Tailwind peer/group)
+    </script>
+</body></html>

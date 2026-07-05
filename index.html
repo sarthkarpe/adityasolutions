@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aditya Infra Solutions | Construction Excellence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error": "#ffffff",
+                    "surface-container-highest": "#dbe4ed",
+                    "secondary-container": "#e2e2e5",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed-dim": "#e9c400",
+                    "tertiary": "#5d5f5f",
+                    "primary-fixed": "#ffe16d",
+                    "surface-container-low": "#ecf5fe",
+                    "error-container": "#ffdad6",
+                    "primary-container": "#ffd700",
+                    "surface-container-high": "#e0e9f2",
+                    "surface-container": "#e6eff8",
+                    "inverse-primary": "#e9c400",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "on-surface-variant": "#4d4732",
+                    "on-primary": "#ffffff",
+                    "surface-bright": "#f6faff",
+                    "background": "#f6faff",
+                    "surface-variant": "#dbe4ed",
+                    "on-tertiary-container": "#5e5f5f",
+                    "primary": "#705d00",
+                    "on-surface": "#141d23",
+                    "on-secondary-container": "#636467",
+                    "tertiary-fixed": "#e2e2e2",
+                    "inverse-on-surface": "#e9f2fb",
+                    "on-error-container": "#93000a",
+                    "on-primary-container": "#705e00",
+                    "surface-tint": "#705d00",
+                    "secondary-fixed": "#e2e2e5",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "on-secondary-fixed": "#1a1c1e",
+                    "on-tertiary": "#ffffff",
+                    "surface-dim": "#d2dbe4",
+                    "outline": "#7e775f",
+                    "inverse-surface": "#293138",
+                    "on-secondary-fixed-variant": "#454749",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "on-primary-fixed": "#221b00",
+                    "secondary-fixed-dim": "#c6c6c9",
+                    "on-background": "#141d23",
+                    "error": "#ba1a1a",
+                    "surface": "#f6faff",
+                    "outline-variant": "#d0c6ab",
+                    "on-primary-fixed-variant": "#544600",
+                    "secondary": "#5d5e61",
+                    "tertiary-container": "#dadada"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-gap": "120px",
+                    "margin-desktop": "48px",
+                    "gutter": "24px",
+                    "margin-mobile": "16px",
+                    "unit": "8px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "body-md": ["Montserrat"],
+                    "label-caps": ["Montserrat"],
+                    "headline-lg": ["Montserrat"],
+                    "display-lg-mobile": ["Montserrat"],
+                    "display-lg": ["Montserrat"],
+                    "body-lg": ["Montserrat"],
+                    "headline-md": ["Montserrat"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .filled-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+        .hero-gradient {
+            background: linear-gradient(to right, rgba(20, 29, 35, 0.9), rgba(20, 29, 35, 0.4));
+        }
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        .perspective-grid {
+            mask-image: linear-gradient(to bottom, transparent, black, transparent);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary selection:text-on-primary">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 w-full z-[100] bg-surface/90 backdrop-blur-md border-b border-outline-variant/30 shadow-sm">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-container-max mx-auto">
+<a class="flex items-center gap-3" href="index.html">
+<svg width="34" height="34" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+<path d="M40 160 L100 40 L160 160 Z" fill="none" stroke="#705d00" stroke-width="14" stroke-linejoin="round"/>
+<path d="M70 160 L100 100 L130 160" fill="none" stroke="#705d00" stroke-width="14" stroke-linejoin="round"/>
+<rect x="90" y="140" width="20" height="20" fill="#705d00"/>
+</svg>
+<span class="font-headline-md text-headline-md font-bold text-on-surface">Aditya Infra</span>
+</a>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="font-body-md text-body-md text-primary font-bold border-b-2 border-primary pb-1" href="index.html">Home</a>
+<a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors duration-300" href="about.html">About</a>
+<a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors duration-300" href="services.html">Services</a>
+<a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors duration-300" href="projects.html">Projects</a>
+<a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors duration-300" href="testimonials.html">Testimonials</a>
+<a class="font-body-md text-body-md text-secondary hover:text-primary transition-colors duration-300" href="contact.html">Contact</a>
+</nav>
+<a class="bg-primary px-8 py-3 rounded-DEFAULT font-label-caps text-label-caps text-on-primary hover:scale-105 active:scale-95 transition-all duration-300 shadow-md inline-block text-center" href="contact.html">
+                Get Quote
+            </a>
+</div>
+</header>
+<!-- Side Floating Actions (Mobile/Desktop Hub) -->
+<div class="fixed right-6 bottom-10 flex flex-col gap-4 z-50">
+<a class="bg-primary p-4 rounded-full text-on-primary shadow-lg hover:scale-110 active:scale-90 transition-transform flex items-center justify-center" href="tel:+919876543210" title="Call Now">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+</a>
+<a class="bg-primary p-4 rounded-full text-on-primary shadow-lg hover:scale-110 active:scale-90 transition-transform flex items-center justify-center" href="https://wa.me/919876543210" title="WhatsApp">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+</a>
+</div>
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center" data-alt="A cinematic, low-angle shot of a towering steel and glass skyscraper under construction during a golden hour sunset. The structure's skeletal frame is silhouetted against a warm amber sky, with massive construction cranes positioned at geometric angles. The scene conveys industrial power, architectural precision, and large-scale progress within a professional corporate infrastructure context." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAWl3CIGAl6aPS58H7ntp3Y8uRA0Uukj_INQXUicT66rLopuNS2EwGNg4AyQdsFAYe9byIfBCvXcPI3iahO8vY6jQs6FshQ9fN9W20IL4lBtI5lBmTMBG4niB__W7djoxOK8ubsfJ5y4Cluu6JQKrwTUJVidh_EDqdngkJRCx4SNHTIBksXD35ykijF3dj06ezncx1qQD46xK6nfJIVJvBrd6o4_8ApOlNo0-DUGAxIIOuGIzkl-bSodqsJ-ZGBYcajeLtLmTBi2f8A')"></div>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 px-margin-desktop max-w-container-max mx-auto w-full">
+<div class="max-w-3xl space-y-8 animate-in fade-in slide-in-from-left-8 duration-1000">
+<h1 class="font-display-lg text-display-lg text-surface-container-lowest leading-tight">
+                    Building Dreams.<br/><span class="text-primary-fixed">Creating Landmarks.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-surface-variant max-w-2xl">
+                    Trusted Construction Partner for Residential, Commercial &amp; Industrial Projects. Engineering excellence delivered with integrity and structural precision.
+                </p>
+<div class="flex flex-wrap gap-6 pt-4">
+<a class="bg-primary-container px-10 py-4 rounded-lg font-label-caps text-label-caps text-on-primary-container font-bold hover:shadow-[0_0_20px_rgba(255,215,0,0.4)] transition-all inline-block text-center" href="contact.html">
+                        Get Free Quote
+                    </a>
+<a class="border-2 border-surface-variant px-10 py-4 rounded-lg font-label-caps text-label-caps text-surface-variant hover:bg-surface-variant hover:text-inverse-surface transition-all inline-block text-center" href="projects.html">
+                        View Projects
+                    </a>
+</div>
+</div>
+</div>
+<!-- Scroll Indicator -->
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 text-primary-fixed animate-bounce">
+<span class="material-symbols-outlined text-4xl">keyboard_double_arrow_down</span>
+</div>
+</section>
+<!-- Statistics Section -->
+<section class="bg-inverse-surface py-20 relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-1 bg-primary/20"></div>
+<div class="px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+<div class="space-y-2">
+<div class="font-display-lg text-primary-fixed counter-val" data-target="500">0+</div>
+<div class="font-label-caps text-label-caps text-surface-variant uppercase tracking-widest">Projects Completed</div>
+</div>
+<div class="space-y-2">
+<div class="font-display-lg text-primary-fixed counter-val" data-target="20">0+</div>
+<div class="font-label-caps text-label-caps text-surface-variant uppercase tracking-widest">Years of Experience</div>
+</div>
+<div class="space-y-2">
+<div class="font-display-lg text-primary-fixed counter-val" data-target="100">0%</div>
+<div class="font-label-caps text-label-caps text-surface-variant uppercase tracking-widest">Quality Assurance</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us - Bento Grid -->
+<section class="py-section-gap px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-20">
+<h2 class="font-headline-lg text-headline-lg mb-4">Foundation of Trust</h2>
+<div class="w-24 h-1.5 bg-primary mx-auto mb-6"></div>
+<p class="text-secondary max-w-2xl mx-auto">Why stakeholders across sectors rely on Aditya Infra for their high-stakes infrastructure needs.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Card 1 -->
+<div class="bg-surface-container-low p-10 rounded-xl border border-outline-variant/30 hover:shadow-xl transition-all group">
+<div class="bg-primary w-16 h-16 rounded-lg flex items-center justify-center mb-8 group-hover:rotate-6 transition-transform">
+<span class="material-symbols-outlined text-on-primary text-3xl" data-icon="engineering">engineering</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">Experienced Team</h3>
+<p class="text-tertiary">Our engineers and architects bring decades of technical expertise to solve complex building challenges.</p>
+</div>
+<!-- Card 2 -->
+<div class="bg-inverse-surface p-10 rounded-xl border border-primary/20 hover:shadow-xl transition-all group text-on-primary">
+<div class="bg-primary-fixed w-16 h-16 rounded-lg flex items-center justify-center mb-8 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-on-primary-fixed text-3xl" data-icon="verified">verified</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4 text-primary-fixed">Quality Construction</h3>
+<p class="text-surface-variant">Uncompromising standards in materials and workmanship, ensuring structural durability for lifetimes.</p>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-low p-10 rounded-xl border border-outline-variant/30 hover:shadow-xl transition-all group">
+<div class="bg-primary w-16 h-16 rounded-lg flex items-center justify-center mb-8 group-hover:-rotate-6 transition-transform">
+<span class="material-symbols-outlined text-on-primary text-3xl" data-icon="history_toggle_off">history_toggle_off</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">On-Time Delivery</h3>
+<p class="text-tertiary">Rigorous project management protocols to ensure your vision becomes reality exactly when promised.</p>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-low p-10 rounded-xl border border-outline-variant/30 hover:shadow-xl transition-all group">
+<div class="bg-primary w-16 h-16 rounded-lg flex items-center justify-center mb-8 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-on-primary text-3xl" data-icon="payments">payments</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">Transparent Pricing</h3>
+<p class="text-tertiary">No hidden costs. Clear, line-item budgeting that builds financial confidence from day one.</p>
+</div>
+<!-- Card 5 -->
+<div class="bg-surface-container-low p-10 rounded-xl border border-outline-variant/30 hover:shadow-xl transition-all group">
+<div class="bg-primary w-16 h-16 rounded-lg flex items-center justify-center mb-8 group-hover:rotate-12 transition-transform">
+<span class="material-symbols-outlined text-on-primary text-3xl" data-icon="construction">construction</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">Safety Standards</h3>
+<p class="text-tertiary">OSHA-compliant sites and zero-tolerance safety policies protect our workforce and your investment.</p>
+</div>
+<!-- Card 6 -->
+<div class="bg-surface-container-low p-10 rounded-xl border border-outline-variant/30 hover:shadow-xl transition-all group">
+<div class="bg-primary w-16 h-16 rounded-lg flex items-center justify-center mb-8 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-on-primary text-3xl" data-icon="sentiment_very_satisfied">sentiment_very_satisfied</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">Customer Satisfaction</h3>
+<p class="text-tertiary">98% retention rate. We build relationships with the same care we build foundations.</p>
+</div>
+</div>
+</section>
+<!-- Services Preview -->
+<section class="bg-surface-container-high py-section-gap">
+<div class="px-margin-desktop max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div>
+<span class="font-label-caps text-label-caps text-primary tracking-[0.2em] uppercase">Expertise</span>
+<h2 class="font-headline-lg text-headline-lg mt-2">Comprehensive Solutions</h2>
+</div>
+<a class="text-primary font-bold flex items-center gap-2 hover:translate-x-2 transition-transform" href="services.html">
+                    Explore All Services <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+<!-- Service 1 -->
+<div class="bg-surface rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl transition-shadow group">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A high-contrast architectural photograph of a luxury modern residential villa with clean white lines, expansive glass walls, and a manicured landscape. The lighting is bright and airy, emphasizing the minimalist aesthetic and premium construction quality. The color palette is dominated by pristine whites and deep charcoals, reflecting a high-end corporate construction style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDed9zrn8ohicaEkVI6SY8-77Pw7DBziG0JpOctI4bgvyz4vNBhb-rEzO1rlYfhxGA_E5KN4-rmb7y1ymbxww_d-aS_rkyBedB4OI1f7Wltw4iCci0OqRsQkVbJ1c61-LvMmjoUHHLpngc5GNYQzeS0M98aAiTVZYOQRj83H4UPlhOLHeJJ2lsqRCjx6CtskV9vHZq3sPz7f98qHN3DW95_44RWXqynzqXzXDiK98ZqikPSNfZquEXfhNoovgWbBlkEAbRooX7vZnEL"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 to-transparent flex items-end p-8">
+<span class="bg-primary text-on-primary font-label-caps text-[10px] px-3 py-1 rounded-full uppercase">Luxury</span>
+</div>
+</div>
+<div class="p-8">
+<h4 class="font-headline-md text-headline-md mb-3">Residential</h4>
+<p class="text-secondary mb-6">From luxury villas to high-rise apartments, we craft living spaces that blend aesthetics with structural integrity.</p>
+<button class="font-label-caps text-label-caps text-primary border-b border-primary pb-1">Learn More</button>
+</div>
+</div>
+<!-- Service 2 -->
+<div class="bg-surface rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl transition-shadow group">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A sharp, professional wide-angle shot of a sleek glass-walled commercial office building in a bustling urban financial district. Reflections of the surrounding city are visible in the glass. The lighting is crisp and cool, with a focus on geometric symmetry and architectural precision. The mood is powerful and corporate, utilizing a color palette of steel grays and deep blues." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKyKSQzt5LeuPNuld2eEWnYmLNc45YfFKlDRbtHJonHdmez60OVF_KVsbyedwQ5I6fOPJ0VPB9uqCFwP7i0BkizD9Lc96WZbIJ5lGURk00MZa55R-5OYviPXO9F_UWh14Tb9F4D57oi-l40m_O7MNHM3R4y0N8mU7zrTSay_06NT33HDUzCqCT2hRYgkr6cLotfwdnq6UV_xBKZ79C7yeNuvE--sYWMAWie7oUhku_tOiKuLzl0D7J6TkxGiaxRfvwcb1AzBnBvtqf"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 to-transparent flex items-end p-8">
+<span class="bg-primary text-on-primary font-label-caps text-[10px] px-3 py-1 rounded-full uppercase">Professional</span>
+</div>
+</div>
+<div class="p-8">
+<h4 class="font-headline-md text-headline-md mb-3">Commercial</h4>
+<p class="text-secondary mb-6">Modern office complexes and retail hubs designed for maximum efficiency and architectural prestige.</p>
+<button class="font-label-caps text-label-caps text-primary border-b border-primary pb-1">Learn More</button>
+</div>
+</div>
+<!-- Service 3 -->
+<div class="bg-surface rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl transition-shadow group">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A massive industrial warehouse and manufacturing plant under construction, featuring heavy steel trusses and wide-span roofing. The scene is illuminated by daylight, highlighting the scale and robust engineering of the facility. The color palette focuses on industrial charcoals and functional metal tones, conveying strength and heavy-duty infrastructure capabilities." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgs8crMWhLRXZAFPwTorFX3G0Kj8s2bvVjvebwlnpOCu9tCiVeddU4J-EfFPfEZOkcTNzOAY1FqqJMZ0opCZUkjmqtxmnNt66IEHuCWQgmEzE_hQxMI8WrOeqCwhyvIHhjS5RIKG3SPTMNL5KPVWnAxvm6fsXK8cuvSl77uS_eUlfqWL1bwKACW-h1qPgVAraupAhuFB0wJ0V7isWYAMO5vq4tr0yxWFp_M9SsLdel0AXAH3uxNbiVAsQafDVQ3rctU2nYEvZ3UWtl"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 to-transparent flex items-end p-8">
+<span class="bg-primary text-on-primary font-label-caps text-[10px] px-3 py-1 rounded-full uppercase">Industrial</span>
+</div>
+</div>
+<div class="p-8">
+<h4 class="font-headline-md text-headline-md mb-3">Industrial</h4>
+<p class="text-secondary mb-6">Specialized manufacturing plants and warehouse facilities engineered for heavy-duty operational demands.</p>
+<button class="font-label-caps text-label-caps text-primary border-b border-primary pb-1">Learn More</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Projects Carousel/Gallery -->
+<section class="py-section-gap overflow-hidden">
+<div class="px-margin-desktop max-w-container-max mx-auto mb-16">
+<h2 class="font-headline-lg text-headline-lg">Signature Landmarks</h2>
+<p class="text-secondary mt-2">A portfolio of excellence across the regional landscape.</p>
+</div>
+<div class="flex gap-8 px-margin-desktop overflow-x-auto no-scrollbar snap-x">
+<!-- Project 1 -->
+<div class="snap-center min-w-[300px] md:min-w-[450px] group relative rounded-2xl overflow-hidden">
+<div class="h-[500px] w-full bg-cover bg-center group-hover:scale-105 transition-transform duration-1000" data-alt="A striking modern corporate headquarters featuring a unique asymmetric design with white concrete and dark glass panels. Set against a clear blue sky, the lighting is bright and crisp. The architectural lines are sharp and intentional, representing a masterpiece of modern construction. The professional aesthetic is grounded by charcoal-toned accents." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDPs5K8u92_RGKSLcf6sMZtNZNUJ8MieFvLKvWZp55e-F7D29IM3HlijV69g_VBBFbv6dH2uM9MV-MSFJYARbSagmnmau2WrjLouVQFgywq-ozUh2iH3p-ODrySlgo8Yv-7o2PEX1lCBoHClESm3HfTHjCCiE5S_K4EjTa0cSP3aTYgVJSd_9f8s3QRYBjfnzEhllF6z0DQutSVmzBw7rQa7FiIHoqGjR8Xk1270p7Va6Tx6WSg1hTU47JSigQCrhnTEI4bidI4WsWR')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background via-on-background/20 to-transparent opacity-90"></div>
+<div class="absolute bottom-0 left-0 p-10 w-full transform translate-y-4 group-hover:translate-y-0 transition-transform">
+<p class="font-label-caps text-label-caps text-primary-fixed mb-2">Corporate HQ</p>
+<h4 class="font-headline-md text-headline-md text-surface-container-lowest mb-1">Nexus Towers</h4>
+<p class="text-surface-variant flex items-center gap-2"><span class="material-symbols-outlined text-sm">location_on</span> Mumbai, India</p>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="snap-center min-w-[300px] md:min-w-[450px] group relative rounded-2xl overflow-hidden">
+<div class="h-[500px] w-full bg-cover bg-center group-hover:scale-105 transition-transform duration-1000" data-alt="An expansive aerial view of a master-planned luxury residential community with numerous contemporary homes, lush green parks, and clean paved roads. The lighting is warm and inviting, suggesting a premium lifestyle. The construction detail is visible in the uniformity and high-end finish of the buildings. Deep charcoal accents contrast with the warm sunset lighting." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC7EiUJQqOfkmergbmyGKeJqayc8h7UE1IZ8u0RH_aExK7tyHqCVou6mkj8Fi1WEbml-gJNCio9W2dsx-tpyuIKtT1_wMTGLNfjqQbe8gvKh53Hk9ZperlOApty7k8daDog5GXO2N5uSexySVbfZNOi6tPi9MvqiC0jCaaLQAXBPAYCLD3BnqD4TivdjYGy4lO05L-ff-zs4dqonqzYpZ9LmsxpurVoXPm0xnGQ8YTSfi8UIAto0XQw2KtW9TD8Jjsvdn6tydrWUcZI')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background via-on-background/20 to-transparent opacity-90"></div>
+<div class="absolute bottom-0 left-0 p-10 w-full transform translate-y-4 group-hover:translate-y-0 transition-transform">
+<p class="font-label-caps text-label-caps text-primary-fixed mb-2">Residential Township</p>
+<h4 class="font-headline-md text-headline-md text-surface-container-lowest mb-1">Serene Estates</h4>
+<p class="text-surface-variant flex items-center gap-2"><span class="material-symbols-outlined text-sm">location_on</span> Pune, India</p>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="snap-center min-w-[300px] md:min-w-[450px] group relative rounded-2xl overflow-hidden">
+<div class="h-[500px] w-full bg-cover bg-center group-hover:scale-105 transition-transform duration-1000" data-alt="A massive, state-of-the-art cold storage and logistics hub with multiple loading docks and high-performance cladding. The lighting is neutral and clear, highlighting the functional and robust nature of the industrial facility. The color palette utilizes steel grays and safety yellows, perfectly matching a professional infrastructure identity." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAR03O-5x4QjCA6yr93zG2Y-fv-zds3zIO1i25VTf5WJyu9A_grLIjLhSmYXPEL0Fjud-CKKvCESMMrc3vFN5n6b6DLgr51Tgtuc-iVd9BfbVD09ohlhAcQmi2jFG9JyxUgMjkRerbZ5To5gr1GlWo_Z4qFdD3pkDJUCecR2VSVyC-sfTTkpUeyyTKoqDLXD95RRdEGwZmRDQpXHuUb789DnSu88arUaheTIccniV3_TSbobHXZjS-uPyCdFA034-t3CZ2u39v_X9wK')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background via-on-background/20 to-transparent opacity-90"></div>
+<div class="absolute bottom-0 left-0 p-10 w-full transform translate-y-4 group-hover:translate-y-0 transition-transform">
+<p class="font-label-caps text-label-caps text-primary-fixed mb-2">Logistics Hub</p>
+<h4 class="font-headline-md text-headline-md text-surface-container-lowest mb-1">Polaris Industrial Park</h4>
+<p class="text-surface-variant flex items-center gap-2"><span class="material-symbols-outlined text-sm">location_on</span> Gujarat, India</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA Section -->
+<section class="relative py-section-gap bg-inverse-surface overflow-hidden">
+<div class="absolute inset-0 opacity-10 pointer-events-none perspective-grid" style="background-image: radial-gradient(#ffe16d 1px, transparent 0); background-size: 40px 40px;"></div>
+<div class="relative z-10 px-margin-desktop max-w-container-max mx-auto text-center">
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary-fixed mb-6">Ready to Build Your Legacy?</h2>
+<p class="text-surface-variant text-body-lg max-w-2xl mx-auto mb-10">
+                Partner with Aditya Infra Solutions for precision engineering and structural excellence. Let's discuss your next landmark project.
+            </p>
+<div class="flex flex-col md:flex-row gap-6 justify-center items-center">
+<a class="bg-primary text-on-primary px-12 py-5 rounded-full font-label-caps text-label-caps hover:scale-105 transition-transform shadow-[0_0_30px_rgba(112,93,0,0.3)] inline-block text-center" href="contact.html">
+                    Start Your Project
+                </a>
+<div class="flex items-center gap-4 text-surface-container-lowest">
+<span class="material-symbols-outlined text-primary-fixed">phone_in_talk</span>
+<span class="font-body-lg">+91 98765 43210</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-inverse-surface dark:bg-surface-container-lowest w-full py-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="font-headline-md text-headline-md text-primary-fixed mb-6">Aditya Infra</div>
+<p class="text-surface-variant font-body-md mb-8">Pioneering excellence in infrastructure development across residential, commercial, and industrial sectors since 2004.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-surface-variant/20 flex items-center justify-center text-primary-fixed hover:bg-primary hover:text-on-primary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">face_nod</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-variant/20 flex items-center justify-center text-primary-fixed hover:bg-primary hover:text-on-primary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">share</span>
+</a>
+</div>
+</div>
+<div>
+<h5 class="text-primary-fixed font-label-caps text-label-caps mb-6 uppercase">Quick Links</h5>
+<ul class="space-y-4">
+<li><a class="text-surface-variant hover:text-primary-fixed hover:underline transition-all" href="about.html">About Our Legacy</a></li>
+<li><a class="text-surface-variant hover:text-primary-fixed hover:underline transition-all" href="projects.html">Current Projects</a></li>
+<li><a class="text-surface-variant hover:text-primary-fixed hover:underline transition-all" href="services.html">Our Services</a></li>
+<li><a class="text-surface-variant hover:text-primary-fixed hover:underline transition-all" href="services.html">Quality Standards</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-primary-fixed font-label-caps text-label-caps mb-6 uppercase">Support</h5>
+<ul class="space-y-4">
+<li><a class="text-surface-variant hover:text-primary-fixed hover:underline transition-all" href="#">Privacy Policy</a></li>
+<li><a class="text-surface-variant hover:text-primary-fixed hover:underline transition-all" href="#">Terms of Service</a></li>
+<li><a class="text-surface-variant hover:text-primary-fixed hover:underline transition-all" href="#">Sitemap</a></li>
+<li><a class="text-surface-variant hover:text-primary-fixed hover:underline transition-all" href="#">Careers</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-primary-fixed font-label-caps text-label-caps mb-6 uppercase">Contact Office</h5>
+<p class="text-surface-variant mb-4">123 Construction Blvd,<br/>Metro Hub, Maharashtra 400001</p>
+<p class="text-surface-variant mb-2">Email: contact@adityainfra.com</p>
+<p class="text-surface-variant">Tel: +91 22 2345 6789</p>
+</div>
+</div>
+<div class="px-margin-desktop max-w-container-max mx-auto mt-20 pt-8 border-t border-surface-variant/10 text-center">
+<p class="text-surface-variant/60 font-body-md">© 2024 Aditya Infra Solutions. All Rights Reserved.</p>
+</div>
+</footer>
+<script>
+        // Intersection Observer for Statistics Counter
+        const statsSection = document.querySelector('.bg-inverse-surface');
+        const counters = document.querySelectorAll('.counter-val');
+        let activated = false;
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !activated) {
+                    counters.forEach(counter => {
+                        const target = +counter.getAttribute('data-target');
+                        let count = 0;
+                        const updateCount = () => {
+                            const increment = target / 50;
+                            if (count < target) {
+                                count += increment;
+                                if (target === 100) {
+                                    counter.innerText = Math.ceil(count) + '%';
+                                } else {
+                                    counter.innerText = Math.ceil(count) + '+';
+                                }
+                                setTimeout(updateCount, 20);
+                            } else {
+                                counter.innerText = (target === 100 ? target + '%' : target + '+');
+                            }
+                        };
+                        updateCount();
+                    });
+                    activated = true;
+                }
+            });
+        }, { threshold: 0.5 });
+
+        if (statsSection) observer.observe(statsSection);
+
+        // Smooth Scroll handling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Hide navigation on certain sub-actions (Simulation of "Dead end" logic)
+        // In a real app, this would be based on route change.
+    </script>
+</body></html>
